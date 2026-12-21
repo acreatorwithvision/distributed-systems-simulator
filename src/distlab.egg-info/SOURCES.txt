@@ -1,9 +1,0 @@
-README.md
-pyproject.toml
-src/distlab/__init__.py
-src/distlab.egg-info/PKG-INFO
-src/distlab.egg-info/SOURCES.txt
-src/distlab.egg-info/dependency_links.txt
-src/distlab.egg-info/requires.txt
-src/distlab.egg-info/top_level.txt
-src/distlab/core/__init__.py
